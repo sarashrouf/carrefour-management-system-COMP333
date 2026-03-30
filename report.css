@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  background: #f4f6f8;
+  color: #333;
+}
+
+
+.sidebar {
+  width: 230px;
+  background: #003087;
+  color: white;
+  padding: 20px;
+  height: 100vh;
+  position: fixed;
+}
+
+.sidebar h2 {
+  margin-bottom: 25px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-menu li {
+  margin-bottom: 15px;
+}
+
+.sidebar-menu a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 14px;
+  display: block;
+  border-radius: 6px;
+}
+
+.sidebar-menu a:hover, .sidebar-menu .active {
+  background: #001e5c;
+}
+
+
+.main-content {
+  margin-left: 250px;
+  padding: 30px;
+  width: calc(100% - 250px);
+}
+
+h1 {
+  margin-bottom: 25px;
+  color: #003087;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+.grid.kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  font-size: 14px;
+  color: #777;
+}
+
+.card p {
+  font-size: 20px;
+  font-weight: bold;
+  color: #28a745;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+th, td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background-color: #003087;
+  color: white;
+}
+
+tr:hover {
+  background-color: #f9f9f9;
+}
+
+
+canvas {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  margin-top: 10px;
+}
+.sidebar h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.sidebar-menu a {
+  text-decoration: none;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.sidebar-menu img {
+  width: 18px;
+  filter: invert(1); 
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu .active {
+  background: #001e5c;
+}
+
+section table td:last-child {
+  font-weight: bold;
+  color: #28a745;
+}
+section table tr:hover td:last-child {
+  color: #1e7e34;
+}
+
+
+section table td:last-child {
+  font-weight: bold;
+}
+
+section table td:last-child:contains("Profit") {
+  color: #28a745;
+}
+section table td:last-child:contains("Loss") {
+  color: #dc3545;
+}
+section table td:last-child:contains("Neutral") {
+  color: #6c757d;
+}
+

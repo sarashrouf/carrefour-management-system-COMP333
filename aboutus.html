@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - O&S Carrefour</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <img src="logo.png" alt="O&S Logo">
+      </div>
+      <div class="nav-links">
+          <a href="index.php"><i class="fas fa-home"></i> Home</a>
+          <a href="aboutus.html"><i class="fas fa-info-circle"></i> About</a>
+          <a href="contact.php"><i class="fas fa-phone"></i> Contact</a>
+          <a href="cart.php"><i class="fas fa-shopping-cart"></i> Cart (<?= !empty($_SESSION['cart']) ? array_sum($_SESSION['cart']) : 0 ?>)</a>
+          <a href="admin_login.php" class="admin-button"><i class="fas fa-tools"></i> Admin</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="banner">
+    <div class="banner-text">
+      <h1>ABOUT US</h1>
+    </div>
+  </section>
+
+  <section class="about-content">
+    <div class="about-img">
+      <img src="Carrefour-store.jpg" alt="Shopping at Carrefour">
+    </div>
+    <div class="about-text">
+      <h2>Welcome to O&S Carrefour</h2>
+      <p>
+        O&S Carrefour is one of the largest retail chains in Palestine, offering a wide range of quality products at unbeatable prices. Our mission is to deliver excellence in everyday shopping, whether in-store or online.
+      </p>
+      <p>
+        Operated in Palestine by O&S Group, Carrefour is known for its commitment to sustainability, fresh food, and top-notch customer service. We believe in innovation and always putting the customer first.
+      </p>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/2838/2838912.png" alt="Wide Variety">
+      <h3>Unmatched Product Variety</h3>
+      <p>
+        We offer an extensive range of products — from groceries to electronics — all under one roof for your convenience.
+      </p>
+    </div>
+
+    <div class="feature-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/476/476863.png" alt="Excellent Customer Service">
+      <h3>Customer-Centric Service</h3>
+      <p>
+        We prioritize your satisfaction with helpful staff, fast checkout, and a smooth online shopping experience.
+      </p>
+    </div>
+
+    <div class="feature-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/891/891419.png" alt="Fast Delivery">
+      <h3>Fast & Reliable Delivery</h3>
+      <p>
+        Get your orders delivered quickly and reliably with our optimized logistics network across Palestine.
+      </p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span>🌃 O&S</span>
+      </div>
+      <div class="footer-links">
+        <a href="#">About Us</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 O&S Carrefour. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
